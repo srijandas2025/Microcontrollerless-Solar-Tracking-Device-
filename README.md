@@ -63,12 +63,6 @@ As the motor turns the solar panel, the two LDRs mounted on opposite edges move 
 
 ---
 
-## Demo Video
-
-> *(Upload your video to the repo or drag-and-drop it directly into the GitHub README editor to embed it here)*
-
----
-
 ## Setup Tip
 
 If the solar panel turns **away** from the light source instead of towards it, simply **swap the two motor wires** connected to Pin 1 (`OUT/1`) and Pin 3 (`OUT/2`).

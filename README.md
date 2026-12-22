@@ -2,6 +2,8 @@
 
 A low-cost, single-axis automatic solar tracking system built using pure analog electronics—no Arduino, no microcontroller, and no coding required. It uses a **TDA2822** dual low-voltage power amplifier IC, two **10kΩ resistors**, and two **LDRs** powered by a single **3.7V Li-ion battery** to automatically rotate a solar panel toward the brightest light source.
 
+https://github.com/user-attachments/assets/ccca8f2b-0333-421b-ba17-63f4ae281030
+
 ![Prototype Photo](./picture%20of%20the%20device.png)
 
 ---
@@ -74,6 +76,7 @@ If the solar panel turns **away** from the light source instead of towards it, s
 ## License
 
 This project is open-source under the [MIT License](LICENSE).
-```[cite: 1, 2]
 
-*(Tip: When you upload `picture of the device.png` to GitHub, renaming it to `prototype.png` without spaces makes the image link cleaner—just update the filename in the README to match.)*
+
+
+

@@ -55,7 +55,7 @@ As the motor turns the solar panel, the two LDRs mounted on opposite edges move 
 * **1×** TDA2822 / TDA2822M (8-pin DIP IC)
 * **2×** LDR (Light Dependent Resistors, matched pair)
 * **2×** 10kΩ Resistors
-* **1×** Low-RPM DC Geared Motor (3V–6V)
+* **1×** N20 low RPM gear DC motor ( under 100mA max)
 * **1×** 3.7V Li-ion Battery
 * **1×** Mini Solar Panel
 * **1×** ON/OFF Rocker Switch *(optional)*
